@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Shrikhand&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #FFF1DE; color: #1F2937; scroll-behavior: smooth; }
+a { @apply underline-offset-4; }
+.container { @apply max-w-6xl mx-auto px-6; }
+
+/* HERO -------------------------------------------------- */
+.hero {
+  position: relative;
+  min-height: clamp(580px, 78vw, 640px);
+  overflow: hidden;
+  background: #FFF1DE;
+}
+.hero-art{
+  position: absolute;
+  right: 0;
+  top: -12px;
+  width: clamp(900px, 60vw + 200px, 1220px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+@media (max-width: 1024px){
+  .hero{
+    min-height: clamp(560px, 88vw, 620px);
+  }
+  .hero-art{
+    right: -2vw;
+    top: -10px;
+    width: clamp(760px, 86vw, 1100px);
+  }
+}
+@media (max-width: 640px){
+  .hero{
+    min-height: clamp(520px, 100vw, 600px);
+  }
+  .hero-art{
+    right: -6vw;
+    top: -6px;
+    width: min(122vw, 980px);
+  }
+}
+
+/* stripes */
+.stripes { background: linear-gradient(90deg,#FF8A3D 0%,#FF8A3D 20%,#F7D59B 20%,#F7D59B 40%,#9FD3E9 40%,#9FD3E9 60%,#0F766E 60%,#0F766E 80%,#EF6C57 80%,#EF6C57 100%) }
